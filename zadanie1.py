@@ -3,7 +3,7 @@ import numpy as np
 import cv2
 import matplotlib.pyplot as plt
 
-URL = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Lemon.jpg/1024px-Lemon.jpg"
+URL = "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon.jpg?width=960"
 PLIK_LOKALNY = "obraz.jpg"
 
 try:
